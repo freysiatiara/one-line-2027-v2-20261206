@@ -112,4 +112,8 @@ is tighter (115 vs 132 bytes, helping the byte tie-break).
   MAKEFUN_OUTPUT_DIR, else /output/entry.txt; plain open/write + chmod 0644.
 - Grader-style check: copy read-only to a temp dir, run from a foreign cwd,
   entry.txt byte-identical on rerun, mode 0644, 115 bytes / 115 chars.
-- Preflight: (filled after run).
+- Preflight: 5 pass, 0 fail, 0 skip — FEE free, OPEN accepting, README
+  matches template (3 badges linked), SIZE 11,853 B, ABOUT homepage +
+  topics OK. Exit 0 (2026-12-06 ~17:2x WIB).
+- Repo: https://github.com/freysiatiara/one-line-2027-v2-20261206, commit
+  707e7edd14efd0485a5739ee3013779b7384da64 (fresh repo, new name free).
